@@ -1,0 +1,10 @@
+[package]
+name = 'zero2prod'
+version = "0.1.0"
+edition = "2024"
+authors = ["zhenbo dou <zhenbodou@gmail.com>"]
+description = "zero2prod project"
+license = "MIT OR BSD-3-Clause"
+
+[dependencies]
+actix-web = "4.11.0"
